@@ -47,8 +47,8 @@
                 <h6 class="fw-bold">Contact</h6>
                 <ul class="list-unstyled">
                     {{-- <li><i class="bi bi-envelope me-1"></i> info@ajkloans.gov.pk</li> --}}
-                    <li><a href="tel:05822 920812"><i class="bi bi-telephone me-1"></i>05822 920812 </a></li>
-                    <li><a href="tel:05822 920813"><i class="bi bi-telephone me-1"></i> 05822 920813 </a></li>
+                    {{-- <li><a href="tel:05822 920812"><i class="bi bi-telephone me-1"></i>05822 920812 </a></li> --}}
+                    {{-- <li><a href="tel:05822 920813"><i class="bi bi-telephone me-1"></i> 05822 920813 </a></li> --}}
                     <li><i class="bi bi-geo-alt me-1"></i> Muzaffarabad, AJK</li>
                 </ul>
             </div>
@@ -90,17 +90,17 @@
                         <strong><i class="bi bi-geo-alt-fill text-danger"></i> مظفرآباد ڈویژن:</strong>
                         ڈپٹی ڈائریکٹر ایڈمن، سمال انڈسٹریز باالمقابل ڈسٹرکٹ ہیڈ کوارٹر کمپلیکس اولڈ سیکریٹریٹ،
                         مظفرآباد<br>
-                        <i class="bi bi-telephone-fill text-success"></i> <strong>05822-920812</strong>
+                        {{-- <i class="bi bi-telephone-fill text-success"></i> <strong>05822-920812</strong> --}}
                     </li>
                     <li class="mt-3">
                         <strong><i class="bi bi-geo-alt-fill text-danger"></i> پونچھ ڈویژن:</strong>
                         ڈویژنل آفیسر، سمال انڈسٹریز نزد ووکیشنل ٹریننگ انسٹی ٹیوٹ AJKTEVTA، راولاکوٹ<br>
-                        <i class="bi bi-telephone-fill text-success"></i> <strong>0344-5529532</strong>
+                        {{-- <i class="bi bi-telephone-fill text-success"></i> <strong>0344-5529532</strong> --}}
                     </li>
                     <li class="mt-3">
                         <strong><i class="bi bi-geo-alt-fill text-danger"></i> میرپور ڈویژن:</strong>
                         ڈویژنل آفیسر، سمال انڈسٹریز D-I اولڈ انڈسٹریل ایریا، میرپور<br>
-                        <i class="bi bi-telephone-fill text-success"></i> <strong>0343-5050388</strong>
+                        {{-- <i class="bi bi-telephone-fill text-success"></i> <strong>0343-5050388</strong> --}}
                     </li>
                 </ul>
             </div>

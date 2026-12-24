@@ -6,11 +6,11 @@
 @section('og_title', 'PMYP: Interest‑Free Loans for AJK Youth Entrepreneurs')
 @section('og_description', 'Explore PMYP’s 0% markup loans of ₨100K–2M for youth aged 18–40 in AJK. Business
     opportunities in tech, tourism, handicrafts & more supported.')
-@section('og_image', asset('/assets/img/public/banner.webp'))
+@section('og_image', asset('/assets/img/public/pmylp-banner.webp'))
 @section('content')
     <!-- Hero Section -->
     <section>
-        <img src="{{ asset('/assets/img/public/banner.webp') }}" style="width: 100%">
+        <img src="{{ asset('/assets/img/public/pmylp-banner.webp') }}" style="width: 100%">
     </section>
     <!-- Apply Section -->
      <section id="about" class="py-2 bg-light d-md-none">
